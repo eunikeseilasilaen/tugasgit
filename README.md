@@ -5,5 +5,5 @@ class=SIO-3
 
 
 # Deskripsi aplikasi
-aplikasi pendekteksi barang a
+aplikasi pendekteksi barang abcd
 
